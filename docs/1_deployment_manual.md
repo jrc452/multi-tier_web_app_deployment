@@ -163,6 +163,8 @@ docker-compose build
 docker-compose up -d
 ````
 
+<!-- ![docker-compose build](screenshots/1_deployment_manual/img1.png "docker-compose build") -->
+
 These commands:
 
 * Create custom images for the frontend and backend services.
